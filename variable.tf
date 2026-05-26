@@ -1,6 +1,5 @@
 
 
-variable "rgnames" {
-  
-}
+variable "rgnames" {}
+variable "rgnames1" {}
 
